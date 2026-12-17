@@ -1,0 +1,15 @@
+=== DOCUMENT CONFIDENTIEL — SOCIÉTÉ EXEMPLE SARL ===
+(document fictif créé pour la démonstration BureauLock)
+
+CONTRAT DE PARTENARIAT — Réf. 2026-117
+
+Client      : Société Fictive Atlas
+Montant     : 1 250 000 DH
+Remise      : 18 % (ne pas communiquer aux autres clients)
+Échéance    : 31 mars 2027
+
+Salaires de l'équipe projet (confidentiel RH) :
+  - Chef de projet ........ 32 000 DH / mois
+  - Ingénieur réseau ...... 18 500 DH / mois
+
+Diffusion interdite en dehors des locaux de l'entreprise.

@@ -1,0 +1,9 @@
+# Fichiers créés à l'exécution (secrets et données) : ne pas publier
+cert.pem
+cle.pem
+donnees/
+employe.json
+serveur.txt
+*.lock
+OUVERT_*
+__pycache__/
